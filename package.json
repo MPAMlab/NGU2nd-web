@@ -31,6 +31,14 @@
     "eslint": "^7.32.0",
     "eslint-plugin-vue": "^8.0.3"
   },
+  "overrides": {
+    "cross-spawn": "^7.1.2",
+    "websocket-driver": "^0.8.3"
+  },
+  "resolutions": {
+    "cross-spawn": "^7.1.2",
+    "websocket-driver": "^0.8.3"
+  },
   "eslintConfig": {
     "root": true,
     "env": {
